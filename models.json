@@ -1,0 +1,90 @@
+{
+  "domains": [
+    "Bone-targeted therapy",
+    "High-risk localised",
+    "Lu-177-PSMA therapy",
+    "Molecular/genetic testing",
+    "PSA persistence/recurrence",
+    "Side-effect management",
+    "mCRPC",
+    "mHSPC"
+  ],
+  "models": {
+    "primary": {
+      "match": {
+        "intercept": -1.9807562659739784,
+        "coefficients": {
+          "share": 3.180308813978427,
+          "margin": 2.670671382933564,
+          "agreement": 0.5317322766627472,
+          "endorsing": 0.3402400905664337,
+          "log2_options": 0.3172739208087459,
+          "Bone-targeted therapy": 0.01148712801101752,
+          "High-risk localised": -0.08171811470872503,
+          "Lu-177-PSMA therapy": -0.012853306621249786,
+          "Molecular/genetic testing": 0.014029747305285266,
+          "PSA persistence/recurrence": 0.1560135428227848,
+          "Side-effect management": 0.04921855476875616,
+          "mCRPC": -0.10551732347445611,
+          "mHSPC": -0.030660184243310903
+        }
+      },
+      "consensus": {
+        "intercept": -3.7156527172109572,
+        "coefficients": {
+          "share": 3.918250543797163,
+          "margin": 2.620742070778165,
+          "agreement": -0.255757071016193,
+          "endorsing": 1.1325867289055236,
+          "log2_options": 0.01931237825136383,
+          "Bone-targeted therapy": -0.05277144607950208,
+          "High-risk localised": -0.07141552959134523,
+          "Lu-177-PSMA therapy": -0.05108806197842739,
+          "Molecular/genetic testing": -0.041176882666639006,
+          "PSA persistence/recurrence": 0.07494673659107752,
+          "Side-effect management": -0.013777263464997315,
+          "mCRPC": 0.03887373595985011,
+          "mHSPC": 0.11640874467020224
+        }
+      }
+    },
+    "sensitivity": {
+      "match": {
+        "intercept": -1.5331574363328557,
+        "coefficients": {
+          "share": 3.14714503285009,
+          "margin": 1.9141446810410045,
+          "agreement": 0.3765478200604859,
+          "endorsing": 0.24001835417653006,
+          "log2_options": 0.15481484224716668,
+          "Bone-targeted therapy": 0.050433257370823985,
+          "High-risk localised": -0.10630756105494601,
+          "Lu-177-PSMA therapy": -0.04573463407645256,
+          "Molecular/genetic testing": 0.019441942033600466,
+          "PSA persistence/recurrence": 0.07264312865315742,
+          "Side-effect management": 0.09917789206584171,
+          "mCRPC": -0.10241099890154602,
+          "mHSPC": 0.01275745477807874
+        }
+      },
+      "consensus": {
+        "intercept": -4.198120597918992,
+        "coefficients": {
+          "share": 4.668765021609649,
+          "margin": 2.201459121349902,
+          "agreement": -0.044127099190004855,
+          "endorsing": 0.8037796679025726,
+          "log2_options": -0.018294265311748527,
+          "Bone-targeted therapy": -0.04062178146263219,
+          "High-risk localised": -0.11659451953100428,
+          "Lu-177-PSMA therapy": -0.032533078327709915,
+          "Molecular/genetic testing": -0.05171233888030612,
+          "PSA persistence/recurrence": 0.10240779692381717,
+          "Side-effect management": 0.012009035647440418,
+          "mCRPC": 0.06250976278869586,
+          "mHSPC": 0.06453507454569356
+        }
+      }
+    }
+  }
+}
